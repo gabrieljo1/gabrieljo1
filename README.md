@@ -16,4 +16,4 @@ Python · Spotify API · Groq · sentence-transformers · BeautifulSoup · Vanil
 
 ## Contact
 
-gabrielsingleton006@gmail.com
+gabrielsingleton66@gmail.com
