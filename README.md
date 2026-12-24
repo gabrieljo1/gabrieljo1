@@ -1,25 +1,31 @@
-# Hi, I'm Gabriel
+# Gabriel Singleton
 
-Third-year MMath (integrated master's) student at the University of Manchester. I build tools that people can actually use, and I test whether they work before I say they do.
+Third-year MMath student at the University of Manchester, looking for UK internships in tech, quant and energy trading.
 
-## Projects
+I build software and run small experiments, then write up what worked, what didn't, and how to check it.
 
-**[OuterSkeleton](https://github.com/gabrieljo1/outerskeleton)** ([live demo](https://gabrieljo1.github.io/outerskeleton/))
-Builds small, secure websites for small shops from one JSON file, and refuses to publish anything invented or unfinished.
+## Start here
 
-**[IronLog](https://github.com/gabrieljo1/ironlog)** ([live demo](https://gabrieljo1.github.io/ironlog/))
-A powerbuilding tracker in a single HTML file. It works offline, and your data stays in your browser.
+### [Forgetting Lab](https://github.com/gabrieljo1/forgetting-lab)
 
-**[Spotify playlist splitter](https://github.com/gabrieljo1/spotify-playlist-splitter)**
-Splits one big playlist into themed ones. Sentence embeddings shortlist the tracks, a language model confirms each one, and you review them before anything is saved.
+Can an AI agent improve a machine learning method when it can't see its own scorer? On a small image benchmark, it raised accuracy from 92.3% to 98.3% on unseen test data. A control run showed that about half the gain was just better training.
 
-**[Meal planner](https://github.com/gabrieljo1/meal-planner)**
-Picks a week of batch-cooked recipes to meet protein, fibre, fat and plant-variety targets, then writes one shopping list split between two supermarkets.
+Python, PyTorch
 
-## Tools I use
+### [OuterSkeleton](https://github.com/gabrieljo1/outerskeleton)
 
-Python, JavaScript, sentence-transformers, Groq, Streamlit, Playwright, pytest and GitHub Actions. I also use AI coding tools.
+Builds small, secure websites for local shops from one JSON file. The build stops if anything is invented, unfinished or unsafe, and 779 automated checks test it.
+
+JavaScript, Playwright · **[Try the demo shop](https://gabrieljo1.github.io/outerskeleton/)**
+
+## More projects
+
+- **[IronLog](https://github.com/gabrieljo1/ironlog)**: a strength-training tracker in a single HTML file. It works offline and needs no account. **[Try it](https://gabrieljo1.github.io/ironlog/)**
+- **[Spotify playlist splitter](https://github.com/gabrieljo1/spotify-playlist-splitter)**: describe a few themes, and it splits one big playlist to match. Embeddings shortlist the tracks, a language model checks each one, and you approve the result.
+- **[Meal planner](https://github.com/gabrieljo1/meal-planner)**: picks a week of recipes to meet nutrition targets, then writes the shopping list.
+
+I use AI coding tools, and test what they produce.
 
 ## Contact
 
-gabrielsingleton66@gmail.com
+[gabrielsingleton66@gmail.com](mailto:gabrielsingleton66@gmail.com)
